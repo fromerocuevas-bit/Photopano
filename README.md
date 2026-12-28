@@ -8,7 +8,7 @@ Panorámicas para Windows: paisajes, interiores, monumentos y todo lo que no cab
 - Windows 10 u 11 de 64 bits
 - La primera vez Windows puede avisar, porque el programa no está firmado
 
-**[Descargar](https://github.com/fromerocuevas-bit/Photopano/releases/latest)** · [Página](https://apps.fromerocuevas.com/photopano/) · [Ayuda](https://apps.fromerocuevas.com/photopano/guia.html)
+**[Descargar](https://github.com/fromerocuevas-bit/Photopano/releases/latest)** · [Página](https://photopano.org/) · [Ayuda](https://apps.fromerocuevas.com/photopano/guia.html)
 
 ¿Has encontrado un fallo? Escribe a fromerocuevas@fromerocuevas.com. Contestaré tan pronto como pueda.
 
